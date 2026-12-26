@@ -1,0 +1,19 @@
+ls- lists out files, folders
+pwd- present working directory
+ls -l long list
+ls -a included hidden files
+ls -l long list with hidden files
+rmdir removes directory
+rm removes files
+rm -r cloud : removes all the recursive files, eventually the directory
+cp f1.txt f1 txt : copies fl items to f2
+echo "" :prints everything in quotes
+cat : displays
+echo "" > f1.txt : writes content and saves to f1.txt
+cp devops/f1.txt cloud : f1.txt is copied to the cloud directory
+vim : to edit the already written file
+:wq : write and quit
+:qa : quit but dont save
+mv devops devopsforlinux : renames devops to linuxfordevops
+wc file1.txt : returns num of lines,num of words,num of letters
+
