@@ -15,4 +15,8 @@ git checkout branch_name - to switch the branches
 
 git checkout -b neha - creates and switches to new branch neha
 
+git add .
 
+git commit -m "added the commands"
+
+git log --oneline
