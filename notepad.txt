@@ -1,0 +1,18 @@
+git init -- initiation of git
+
+git pull - to pull the local changes to remote repo
+This fetches and integrates changes from the remote main branch into your current local branch.
+
+git push - to push the local changes to remote repo
+
+git remote add #url - 
+To pull changes, configuring a remote is optional if you specify the URL and branch.
+To conveniently fetch and switch between remote branches, configuring origin is recommended.
+
+git branch -a - lists all the barnches in the repo
+
+git checkout branch_name - to switch the branches
+
+git checkout -b neha - creates and switches to new branch neha
+
+
